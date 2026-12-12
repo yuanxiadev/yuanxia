@@ -412,6 +412,16 @@
     margin-bottom: 14px;
     font-variant-numeric: tabular-nums;
   }
+  /* 版本号后的发布日期标注，用于标示当次版本的发布时间 */
+  .changelog-date {
+    margin-left: 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: var(--text-tertiary);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
   .changelog-points {
     list-style: none;
     display: flex;
@@ -1027,6 +1037,16 @@
     </div>
     <div class="changelog-list" data-panel="changelog-music" hidden>
       <div class="changelog-item">
+        <h3 class="changelog-version">V1.1.0</h3>
+        <ul class="changelog-points">
+          <li>修复部分已知问题，整体使用体验得到优化</li>
+          <li>音乐播放功能现已支持上岛使用</li>
+          <li>新增一起听、任务中心、倍速播放三项实用功能</li>
+          <li>收藏与记录内容支持同步至服务器</li>
+          <li>优化人声分离的运行逻辑，使用流畅度与功能性进一步提升</li>
+        </ul>
+      </div>
+      <div class="changelog-item">
         <h3 class="changelog-version">V1.0.0</h3>
         <ul class="changelog-points">
           <li>全新元匣音乐正式上线</li>
@@ -1082,7 +1102,7 @@
         <div class="download-card-body">
           <div class="download-card-title">
             <h4>元匣音乐</h4>
-            <span class="download-card-version">V1.0.0</span>
+            <span class="download-card-version">V1.1.0</span>
           </div>
           <p class="download-card-desc">一款简洁的音乐播放器</p>
         </div>
